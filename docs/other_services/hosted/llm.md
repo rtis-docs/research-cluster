@@ -74,8 +74,9 @@ Currently, eResearch Solutions makes the following self-hosted models available 
 |ONCAMPUS/Qwen3.5-9B     |[Qwen 3.5 9B BF16](https://huggingface.co/Qwen/Qwen3.5-9B)                |9B        |BF16         |text-only|[Apache-2.0](https://choosealicense.com/licenses/apache-2.0/)|
 |ONCAMPUS/gemma-4-12B-it |[Google Gemma 4 12B IT BF16](https://huggingface.co/google/gemma-4-12B-it)|12B       |BF16         |image-text-to-text|[Apache-2.0](https://choosealicense.com/licenses/apache-2.0/)|
 |ONCAMPUS/BAAI/bge-m3    |[BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)                         |0.568B    |FP16         |multilingual text embedding|[MIT](https://choosealicense.com/licenses/mit/)|
-|ONCAMPUS/TEST_qwen3.8-27b-int8-w8a16|[Qwen 3.8 27B W8A16](https://huggingface.co/lued/Qwen3.8-27B-INT8-W8A16-MTP)|27B|W8A16|image-text-to-text|[Apache-2.0](https://choosealicense.com/licenses/apache-2.0/)|
-|ONCAMPUS/TEST_Qwen-Image2.1|[Qwen Image 2.1](https://huggingface.co/Qwen/Qwen-Image-2.1)           |7B|BF16|image-text-to-image|[Qwen Research License Agreement](https://huggingface.co/Qwen/Qwen-Image-2.1/tree/main/LICENSE)|
+|ONCAMPUS/qwen3.8-27b-int8-w8a16|[Qwen 3.8 27B W8A16](https://huggingface.co/lued/Qwen3.8-27B-INT8-W8A16-MTP)|27B|W8A16|image-text-to-text|[Apache-2.0](https://choosealicense.com/licenses/apache-2.0/)|
+|ONCAMPUS/qwen4-35b-a3b-int4|[Qwen 4 35B INT4](https://huggingface.co/Pilcothink/Qwen4-35B-A3B-int4-AutoRound)|~27B|INT4|image-text-to-text|[Apache-2.0](https://choosealicense.com/licenses/apache-2.0/)|
+|ONCAMPUS/Qwen-Image2.1|[Qwen Image 2.1](https://huggingface.co/Qwen/Qwen-Image-2.1)           |7B|BF16|image-text-to-image|[Qwen Research License Agreement](https://huggingface.co/Qwen/Qwen-Image-2.1/tree/main/LICENSE)|
 
 
 
