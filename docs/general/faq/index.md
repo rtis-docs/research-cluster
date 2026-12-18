@@ -72,6 +72,14 @@ If you are new to the cluster, the FAQ is not the place to start — work throug
 - [Can I share data with someone outside Otago?](sharing_data.md#can-i-share-data-with-someone-outside-otago)
 - [How do I move data to and from HCS?](sharing_data.md#how-do-i-move-data-to-and-from-hcs)
 
+## [Migrating from REANNZ](reannz_migration.md)
+
+- [How do I move my data from REANNZ to Aoraki?](reannz_migration.md#how-do-i-move-my-data-from-reannz-to-aoraki)
+- [What do I need before I start?](reannz_migration.md#what-do-i-need-before-i-start)
+- [How do I migrate, step by step?](reannz_migration.md#how-do-i-migrate-step-by-step)
+- [Which Globus collection should I use?](reannz_migration.md#which-globus-collection-should-i-use)
+- [Who can help if something goes wrong?](reannz_migration.md#who-can-help-if-something-goes-wrong)
+
 ## [Software and Environments](software.md)
 
 - [Is a particular piece of software installed?](software.md#is-a-particular-piece-of-software-installed)
